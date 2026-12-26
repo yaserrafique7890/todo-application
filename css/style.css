@@ -1,0 +1,325 @@
+
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    font-family: Arial, sans-serif;
+    background-color: #f4f7fc;
+    color: #263445;
+    line-height: 1.6;
+}
+
+
+header {
+    background-color: #2563eb;
+    color: #ffffff;
+    text-align: center;
+    padding: 35px 20px;
+}
+
+header h1 {
+    font-size: 32px;
+    margin-bottom: 5px;
+}
+
+header p {
+    font-size: 16px;
+    color: #e0eaff;
+}
+
+
+main {
+    max-width: 1000px;
+    width: 90%;
+    margin: 35px auto;
+}
+
+
+.task-form-section,
+.tasks-section {
+    background-color: #ffffff;
+    padding: 25px;
+    margin-bottom: 25px;
+    border-radius: 12px;
+    box-shadow: 0 4px 15px rgba(0, 0, 0, 0.06);
+}
+
+section h2 {
+    font-size: 22px;
+    margin-bottom: 20px;
+    color: #1e293b;
+}
+
+
+form {
+    display: flex;
+    align-items: end;
+    gap: 15px;
+}
+
+.form-group {
+    display: flex;
+    flex-direction: column;
+    flex: 1;
+    gap: 7px;
+}
+
+.form-group label {
+    font-weight: bold;
+    font-size: 14px;
+}
+
+.form-group input,
+.form-group select {
+    width: 100%;
+    padding: 12px;
+    border: 1px solid #d5deea;
+    border-radius: 7px;
+    font-size: 14px;
+    background-color: #ffffff;
+    outline: none;
+}
+
+.form-group input:focus,
+.form-group select:focus {
+    border-color: #2563eb;
+}
+
+
+button {
+    border: none;
+    cursor: pointer;
+    font-size: 14px;
+    border-radius: 7px;
+    transition: 0.3s ease;
+}
+
+.add-btn {
+    background-color: #2563eb;
+    color: #ffffff;
+    padding: 12px 22px;
+    white-space: nowrap;
+}
+
+.add-btn:hover {
+    background-color: #1d4ed8;
+}
+
+.filter-buttons {
+    display: flex;
+    gap: 10px;
+    margin-bottom: 20px;
+}
+
+.filter-btn {
+    padding: 9px 20px;
+    background-color: #eef2f7;
+    color: #475569;
+}
+
+.filter-btn:hover,
+.filter-btn.active-filter {
+    background-color: #2563eb;
+    color: #ffffff;
+}
+
+
+.task-list {
+    list-style: none;
+}
+
+.task-item {
+    display: flex;
+    align-items: center;
+    gap: 15px;
+    padding: 16px;
+    margin-bottom: 12px;
+    background-color: #f8fafc;
+    border: 1px solid #e2e8f0;
+    border-radius: 9px;
+}
+
+.task-item input[type="checkbox"] {
+    width: 17px;
+    height: 17px;
+    cursor: pointer;
+}
+
+.task-title {
+    flex: 1;
+    font-size: 15px;
+    font-weight: 600;
+}
+
+
+.priority {
+    padding: 5px 12px;
+    border-radius: 20px;
+    font-size: 12px;
+    font-weight: bold;
+}
+
+.priority.low {
+    background-color: #dcfce7;
+    color: #15803d;
+}
+
+.priority.medium {
+    background-color: #ffedd5;
+    color: #c2410c;
+}
+
+.priority.high {
+    background-color: #fee2e2;
+    color: #dc2626;
+}
+
+
+.due-date {
+    color: #64748b;
+    font-size: 13px;
+    white-space: nowrap;
+}
+
+.task-actions {
+    display: flex;
+    gap: 7px;
+}
+
+.edit-btn {
+    background-color: #dbeafe;
+    color: #1d4ed8;
+    padding: 7px 12px;
+}
+
+.edit-btn:hover {
+    background-color: #bfdbfe;
+}
+
+.delete-btn {
+    background-color: #fee2e2;
+    color: #dc2626;
+    padding: 7px 12px;
+}
+
+.delete-btn:hover {
+    background-color: #fecaca;
+}
+
+.task-item.completed .task-title {
+    text-decoration: line-through;
+    color: #94a3b8;
+}
+
+footer {
+    background-color: #1e293b;
+    color: #cbd5e1;
+    text-align: center;
+    padding: 20px;
+    margin-top: 35px;
+}
+
+@media (max-width: 768px) {
+
+    main {
+        width: 94%;
+    }
+
+    form {
+        flex-wrap: wrap;
+    }
+
+    .form-group {
+        flex: 1 1 45%;
+    }
+
+    .add-btn {
+        width: 100%;
+    }
+
+    .task-item {
+        flex-wrap: wrap;
+    }
+
+    .task-title {
+        min-width: 60%;
+    }
+
+}
+
+@media (max-width: 480px) {
+
+    header {
+        padding: 25px 15px;
+    }
+
+    header h1 {
+        font-size: 25px;
+    }
+
+    main {
+        width: 94%;
+        margin: 20px auto;
+    }
+
+    .task-form-section,
+    .tasks-section {
+        padding: 18px 14px;
+    }
+
+    form {
+        flex-direction: column;
+        align-items: stretch;
+    }
+
+    .form-group {
+        width: 100%;
+    }
+
+    .add-btn {
+        width: 100%;
+    }
+
+    .filter-buttons {
+        flex-wrap: wrap;
+    }
+
+    .filter-btn {
+        flex: 1;
+        padding: 9px 10px;
+    }
+
+    .task-item {
+        align-items: flex-start;
+        gap: 10px;
+        padding: 13px;
+    }
+
+    .task-title {
+        min-width: 0;
+        flex: 1;
+        font-size: 14px;
+    }
+
+    .priority {
+        font-size: 11px;
+    }
+
+    .due-date {
+        width: 100%;
+        padding-left: 27px;
+    }
+
+    .task-actions {
+        width: 100%;
+        padding-left: 27px;
+    }
+
+    footer {
+        font-size: 13px;
+    }
+
+}
